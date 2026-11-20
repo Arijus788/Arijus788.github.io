@@ -81,3 +81,51 @@ p,
   outline: 1px dashed #6d8792;
   box-shadow: inset 0 -3px 0 rgb(109 135 146 / 45%);
 }
+
+
+/* Complementary task — Lab 8 table */
+.lab8-table {
+  --bs-table-border-color: rgb(255 255 255 / 40%);
+}
+
+.lab8-table th,
+.lab8-table td {
+  padding: 12px;
+  text-align: center;
+  color: #fff;
+}
+
+.lab8-table thead th {
+  background-color: #293d48;
+}
+
+.lab8-table tbody td {
+  background-color: #111c23;
+}
+
+.lab8-table tbody tr:hover td {
+  background-color: #22353f;
+}
+/* Complementary task — Lab 8 lists */
+.lab8-unordered {
+  list-style-type: square;
+}
+
+.lab8-ordered {
+  list-style-type: decimal-leading-zero;
+}
+
+.lab8-unordered > li::marker,
+.lab8-ordered > li::marker {
+  color: #9ed5e8;
+  font-weight: bold;
+}
+
+/* Give the nested list different markers */
+:is(.lab8-unordered, .lab8-ordered) ul {
+  list-style-type: circle;
+}
+
+:is(.lab8-unordered, .lab8-ordered) ol {
+  list-style-type: lower-alpha;
+}
