@@ -129,3 +129,170 @@ p,
 :is(.lab8-unordered, .lab8-ordered) ol {
   list-style-type: lower-alpha;
 }
+
+/* Laboratory Work 10 - Task 2 */
+
+/* Kanban board */
+
+#skill-progress .skill-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Category columns */
+
+#skill-progress .skill-column {
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#skill-progress .skill-column h4 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Category colours */
+
+#skill-progress .planned {
+    background-color: #29323b;
+}
+
+#skill-progress .in-progress {
+    background-color: #174c63;
+}
+
+#skill-progress .completed {
+    background-color: #1b493b;
+}
+
+/* Individual skill cards */
+
+#skill-progress .skill-card {
+    background-color: #141f26;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #1387c1;
+}
+
+#skill-progress .skill-card h5 {
+    color: white;
+    font-size: 16px;
+}
+
+#skill-progress .skill-card p {
+    color: #b8c5cc;
+    font-size: 14px;
+}
+
+#skill-progress .skill-card span {
+    display: inline-block;
+    background-color: #174c63;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Laboratory Work 10 - Task 3 */
+
+#skill-progress .xp-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+#skill-progress .xp-box {
+    background-color: #141f26;
+    border: 1px solid #174c63;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+#skill-progress .xp-box p {
+    color: #b8c5cc;
+    margin-bottom: 5px;
+}
+
+#skill-progress .xp-box h3 {
+    color: #1387c1;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Laboratory Work 10 - Task 4 */
+
+#skill-progress .xp-progress {
+    background-color: #141f26;
+    padding: 20px;
+    border: 1px solid #174c63;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+#skill-progress .xp-bar {
+    width: 100%;
+    height: 25px;
+    background-color: #29323b;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+#skill-progress .xp-fill {
+    width: 60%;
+    height: 100%;
+    background-color: #1387c1;
+    color: white;
+    text-align: center;
+    line-height: 25px;
+    border-radius: 20px;
+}
+
+/* Laboratory Work 10 - Task 5 */
+
+#skill-progress .skill-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+#skill-progress .stat-box {
+    background-color: #141f26;
+    border: 1px solid #174c63;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+#skill-progress .stat-box p {
+    color: #b8c5cc;
+    margin-bottom: 5px;
+}
+
+#skill-progress .stat-box h3 {
+    color: #1387c1;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Laboratory Work 10 - Task 6 */
+
+@media (max-width: 768px) {
+
+    #skill-progress .skill-board {
+        grid-template-columns: 1fr;
+    }
+
+    #skill-progress .xp-info {
+        grid-template-columns: 1fr;
+    }
+
+    #skill-progress .skill-stats {
+        grid-template-columns: 1fr;
+    }
+}
