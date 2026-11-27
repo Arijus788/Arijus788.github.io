@@ -296,3 +296,93 @@ p,
         grid-template-columns: 1fr;
     }
 }
+
+/* Laboratory Work 10 - Complementary Task 1 */
+
+#services.animated-gradient {
+    background: linear-gradient(
+        45deg,
+        #101a20,
+        #174c63,
+        #12384d,
+        #141f26
+    );
+
+    background-size: 400% 400%;
+    animation: gradientMovement 8s ease infinite;
+}
+
+@keyframes gradientMovement {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* Laboratory Work 10 - Complementary Task 2 */
+
+/* Shape container */
+
+.animated-shapes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    min-height: 140px;
+}
+
+/* Circle */
+
+.floating-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #1387c1;
+    border-radius: 50%;
+    animation: floatShape 3s ease-in-out infinite;
+}
+
+/* Triangle */
+
+.rotating-triangle {
+    width: 0;
+    height: 0;
+    border-left: 35px solid transparent;
+    border-right: 35px solid transparent;
+    border-bottom: 60px solid #4d9bb5;
+    animation: rotateShape 5s linear infinite;
+}
+
+/* Floating animation */
+
+@keyframes floatShape {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Rotating animation */
+
+@keyframes rotateShape {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
