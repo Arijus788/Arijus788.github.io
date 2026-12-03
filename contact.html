@@ -127,35 +127,52 @@
               <h3>Get In Touch</h3>
               <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
 
-              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-                <div class="row gy-4">
+<form id="contactForm" data-aos="fade-up" data-aos-delay="200">
+  <div class="row gy-4">
 
-                  <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
-                  </div>
+    <div class="col-md-6">
+      <input type="text" id="firstName" class="form-control" placeholder="First name" required>
+    </div>
 
-                  <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-                  </div>
+    <div class="col-md-6">
+      <input type="text" id="lastName" class="form-control" placeholder="Last name" required>
+    </div>
 
-                  <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-                  </div>
+    <div class="col-md-6">
+      <input type="email" id="email" class="form-control" placeholder="Email address" required>
+    </div>
 
-                  <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-                  </div>
+    <div class="col-md-6">
+      <input type="tel" id="phone" class="form-control" placeholder="Phone number" required>
+    </div>
 
-                  <div class="col-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
+    <div class="col-12">
+      <input type="text" id="address" class="form-control" placeholder="Address" required>
+    </div>
 
-                    <button type="submit" class="btn">Send Message</button>
-                  </div>
+    <div class="col-12">
+      <label for="rating1">How would you rate the website design?</label>
+      <input type="number" id="rating1" class="form-control" min="1" max="10" placeholder="1-10" required>
+    </div>
 
-                </div>
-              </form>
+    <div class="col-12">
+      <label for="rating2">How easy is the website to navigate?</label>
+      <input type="number" id="rating2" class="form-control" min="1" max="10" placeholder="1-10" required>
+    </div>
+
+    <div class="col-12">
+      <label for="rating3">How would you rate the website overall?</label>
+      <input type="number" id="rating3" class="form-control" min="1" max="10" placeholder="1-10" required>
+    </div>
+
+    <div class="col-12 text-center">
+      <button type="submit" id="submitBtn" class="btn" disabled>Submit</button>
+    </div>
+
+  </div>
+</form>
+<div id="formResults" class="mt-4"></div>
+<div id="averageResult" class="mt-3"></div>
 
             </div>
           </div>
@@ -211,7 +228,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
-
+  <script src="assets/js/custom.js"></script>
 </body>
 
 </html>
