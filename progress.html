@@ -86,17 +86,17 @@
 
   <div class="xp-box">
     <p>Total XP</p>
-    <h3>180 XP</h3>
+    <h3 id="totalXP">180 XP</h3>
   </div>
 
   <div class="xp-box">
     <p>Current Level</p>
-    <h3>Level 3</h3>
+    <h3 id="currentLevel">Level 3</h3>
   </div>
 
   <div class="xp-box">
     <p>Rank</p>
-    <h3>Specialist</h3>
+    <h3 id="currentRank">Specialist</h3>
   </div>
 
 </div>
@@ -104,15 +104,15 @@
 
 <div class="xp-progress">
 
-  <h4>Progress to Level 4</h4>
+  <h4 id="progressTitle">Progress to Level 4</h4>
 
-  <p>180 / 300 XP</p>
+  <p id="progressXP">180 / 300 XP</p>
 
   <div class="xp-bar">
-    <div class="xp-fill">60%</div>
+    <div class="xp-fill" id="xpFill">20%</div>
   </div>
 
-  <p>120 XP remaining</p>
+  <p id="remainingXP">120 XP remaining</p>
 
 </div>
 <!-- Task 5: Skill statistics -->
@@ -121,97 +121,37 @@
 
   <div class="stat-box">
     <p>Total Skills</p>
-    <h3>8</h3>
+    <h3 id="totalSkills">8</h3>
   </div>
 
   <div class="stat-box">
     <p>Completed Skills</p>
-    <h3>3</h3>
+    <h3 id="completedCount">3</h3>
   </div>
 
   <div class="stat-box">
     <p>Completion Rate</p>
-    <h3>37.5%</h3>
+    <h3 id="completionRate">37.5%</h3>
   </div>
 
 </div>
   <h3>Skill Kanban Board</h3>
 
-  <div class="skill-board">
+<div class="skill-board">
 
-    <!-- Planned -->
-
-    <div class="skill-column planned">
-
-      <h4>Planned</h4>
-
-      <div class="skill-card">
-        <h5>Embedded Systems</h5>
-        <p>Status: Planned</p>
-        <span>60 XP</span>
-      </div>
-
-      <div class="skill-card">
-        <h5>JavaScript</h5>
-        <p>Status: Planned</p>
-        <span>50 XP</span>
-      </div>
-
-    </div>
-
-    <!-- In Progress -->
-
-    <div class="skill-column in-progress">
-
-      <h4>In Progress</h4>
-
-      <div class="skill-card">
-        <h5>Python</h5>
-        <p>Status: In Progress</p>
-        <span>70 XP</span>
-      </div>
-
-      <div class="skill-card">
-        <h5>Electronics</h5>
-        <p>Status: In Progress</p>
-        <span>60 XP</span>
-      </div>
-
-      <div class="skill-card">
-        <h5>MATLAB</h5>
-        <p>Status: In Progress</p>
-        <span>40 XP</span>
-      </div>
-
-    </div>
-
-    <!-- Completed -->
-
-    <div class="skill-column completed">
-
-      <h4>Completed</h4>
-
-      <div class="skill-card">
-        <h5>HTML</h5>
-        <p>Status: Completed</p>
-        <span>60 XP</span>
-      </div>
-
-      <div class="skill-card">
-        <h5>CSS</h5>
-        <p>Status: Completed</p>
-        <span>50 XP</span>
-      </div>
-
-      <div class="skill-card">
-        <h5>C++ Basics</h5>
-        <p>Status: Completed</p>
-        <span>70 XP</span>
-      </div>
-
-    </div>
-
+  <div class="skill-column planned" id="plannedSkills">
+    <h4>Planned</h4>
   </div>
+
+  <div class="skill-column in-progress" id="inProgressSkills">
+    <h4>In Progress</h4>
+  </div>
+
+  <div class="skill-column completed" id="completedSkills">
+    <h4>Completed</h4>
+  </div>
+
+</div>
 
 </div>
 
@@ -263,6 +203,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/progress.js"></script>
 
 </body>
 
