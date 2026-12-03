@@ -38,6 +38,7 @@ select.value = skill.status;
 
 select.addEventListener("change", function() {
     skill.status = select.value;
+    saveSkills();
     renderSkills();
     updateXP();
     updateStatistics();
@@ -129,6 +130,29 @@ function updateStatistics() {
     document.getElementById("completionRate").innerText = percentage + "%";
 }
 
+function saveSkills() {
+    localStorage.setItem("skills", JSON.stringify(skills));
+}
+
+function loadSkills() {
+    const savedSkills = localStorage.getItem("skills");
+
+    if (savedSkills) {
+        const stored = JSON.parse(savedSkills);
+
+        skills.forEach(function(skill) {
+            const saved = stored.find(function(item) {
+                return item.name === skill.name;
+            });
+
+            if (saved) {
+                skill.status = saved.status;
+            }
+        });
+    }
+}
+
+loadSkills();
 renderSkills();
 updateXP();
 updateStatistics();
